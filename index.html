@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Julien Boblique — Science 4.0 | Recherche indépendante</title>
-<meta name="description" content="Publications scientifiques de Julien Boblique : biophysique, cybernétique, thermodynamique hors équilibre, sommeil paradoxal, instabilité de Hopf et projet lunaire L-ZAC.">
+<meta name="description" content="Publications scientifiques de Julien Boblique : biophysique, cybernétique, thermodynamique hors équilibre, oncologie théorique, sommeil paradoxal, instabilité de Hopf et projet lunaire L-ZAC.">
 <link rel="canonical" href="https://julien-science40.github.io/science40/">
 <meta property="og:title" content="Julien Boblique — Science 4.0">
 <meta property="og:description" content="Publications et recherche indépendante en biophysique, thermodynamique hors équilibre et cybernétique.">
@@ -22,6 +22,28 @@
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Cybernetic Damping Failure in REM Sleep Phase Transitions: A Non-Equilibrium Thermodynamic Hypothesis of Brainstem Motor Gating and Parasomnias","author":{"@type":"Person","name":"Julien Boblique"},"datePublished":"2026-11-12","isPartOf":{"@type":"Periodical","name":"American Journal of Psychiatry Research"},"identifier":"10.68438/2026.1010","url":"https://felizpublishers.com/articles/cybernetic-damping-failure-in-rem-sleep-phase-transitions-a-non-equilibrium-thermodynamic-hypothesis-of-brainstem-motor-gating-and-parasomnias","inLanguage":"en"}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"ScholarlyArticle",
+ "headline":"Interstitial Fluid Pressure and Tumor Cell Dissemination: Hydrodynamic Constraints and Testable Cybernetic Hypotheses in Clinical Oncology",
+ "author":{"@type":"Person","name":"Julien Boblique"},
+ "datePublished":"2026-11-24",
+ "isPartOf":{
+  "@type":"Periodical",
+  "name":"Online Journal of Clinical and Medical Case Reports",
+  "issn":"3067-7130"
+ },
+ "volumeNumber":"3",
+ "issueNumber":"1",
+ "pageStart":"1",
+ "pageEnd":"8",
+ "identifier":"10.64258/3067-7130.2026.1020065",
+ "url":"https://laurinpublishers.com/Journals/OCLMCR/Interstitial-Fluid-Pressure-and-Tumor-Cell-Dissemination-Hydrodynamic-Constraints-and-Testable-Cybernetic-Hypotheses-in-Clinical-Oncology-065.pdf",
+ "inLanguage":"en"
+}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,8 +63,10 @@
  --blue:#38bdf8;
  --green:#34d399;
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+
 body{
  background:var(--bg);
  color:var(--text);
@@ -50,6 +74,7 @@ body{
  margin:0;
  padding:36px 18px 70px;
 }
+
 .container{max-width:880px;margin:auto}
 h1{font-size:2.25rem;line-height:1.15;color:white;margin:0 0 8px}
 h2{font-size:1.28rem;color:white;margin:0 0 16px}
@@ -59,6 +84,7 @@ p{margin:0 0 12px;color:#cbd5e1}
 header{padding-bottom:25px;border-bottom:1px solid var(--border)}
 a{color:var(--blue)}
 .links{display:flex;flex-wrap:wrap;gap:9px}
+
 .links a,.btn,.tab{
  background:#111827;
  border:1px solid var(--border);
@@ -69,7 +95,12 @@ a{color:var(--blue)}
  font-size:.84rem;
  cursor:pointer;
 }
-.links a:hover,.btn:hover{border-color:var(--blue);color:var(--blue)}
+
+.links a:hover,.btn:hover{
+ border-color:var(--blue);
+ color:var(--blue);
+}
+
 .tabs{
  display:flex;
  gap:7px;
@@ -78,11 +109,19 @@ a{color:var(--blue)}
  margin-bottom:24px;
  border-bottom:1px solid var(--border);
 }
+
 button{font-family:inherit}
 .tab{white-space:nowrap;background:transparent}
-.tab.active{color:#fff;background:var(--hover);border-bottom:2px solid var(--blue)}
+
+.tab.active{
+ color:#fff;
+ background:var(--hover);
+ border-bottom:2px solid var(--blue);
+}
+
 .panel{display:none}
 .panel.active{display:block}
+
 .card{
  padding:22px;
  background:var(--surface);
@@ -90,14 +129,22 @@ button{font-family:inherit}
  border-radius:10px;
  margin:0 0 18px;
 }
+
 .feature{
  border-color:#155e75;
  background:linear-gradient(115deg,#0c2636,#111827);
 }
-.feature small{color:#7dd3fc;font-weight:700;letter-spacing:.08em}
+
+.feature small{
+ color:#7dd3fc;
+ font-weight:700;
+ letter-spacing:.08em;
+}
+
 .feature ul{margin:10px 0 0;padding-left:18px}
 .feature li{margin-bottom:7px}
 .feature a{color:#7dd3fc}
+
 .search{
  width:100%;
  border:1px solid var(--border);
@@ -108,11 +155,13 @@ button{font-family:inherit}
  margin:0 0 24px;
  font:inherit;
 }
+
 .group{
  margin:26px 0 13px;
  padding-bottom:8px;
  border-bottom:1px dashed var(--border);
 }
+
 .pub{
  padding:15px;
  margin:0 0 12px;
@@ -120,15 +169,18 @@ button{font-family:inherit}
  border-radius:8px;
  background:#101927;
 }
+
 .pub:hover{border-color:#2563eb}
 .pub.recent{border-color:#155e75;background:#102437}
 .pub.hidden,.group-section.hidden{display:none}
+
 .pub-title{
  font-weight:650;
  color:#fff;
  line-height:1.4;
  margin-bottom:7px;
 }
+
 .pub-title a{text-decoration:none;color:#fff}
 .pub-title a:hover{color:var(--blue)}
 .meta{font-size:.8rem;color:var(--muted);line-height:1.6}
@@ -137,6 +189,7 @@ button{font-family:inherit}
 .status.preprint{color:var(--blue)}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .btn{padding:5px 10px;font-size:.77rem}
+
 .tag{
  border:1px solid #2563eb;
  border-radius:6px;
@@ -146,7 +199,9 @@ button{font-family:inherit}
  font-size:.79rem;
  margin:8px 0 0;
 }
+
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+
 .notice{
  border-left:3px solid #fbbf24;
  background:#32271640;
@@ -154,13 +209,17 @@ button{font-family:inherit}
  border-radius:5px;
  margin:16px 0;
 }
+
 .notice p{margin:0}
+
 .lunar{
  background:linear-gradient(115deg,#10253a,#0c1424);
  border-color:#1c5d86;
  padding:30px;
 }
+
 .lunar h2{font-size:1.8rem}
+
 footer{
  margin-top:45px;
  padding-top:20px;
@@ -169,9 +228,11 @@ footer{
  color:var(--muted);
  font-size:.8rem;
 }
+
 ul{padding-left:22px}
 li{margin-bottom:6px}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+
 @media(max-width:640px){
  body{padding:25px 14px 60px}
  .grid{grid-template-columns:1fr}
@@ -191,6 +252,7 @@ li{margin-bottom:6px}
  Science 4.0 · Recherche indépendante · Biophysique,
  thermodynamique hors équilibre &amp; cybernétique
 </div>
+
 <div class="links">
  <a href="https://orcid.org/0009-0009-0648-5970" target="_blank" rel="noopener noreferrer">ORCID</a>
  <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Boblique%2C%20Julien%22" target="_blank" rel="noopener noreferrer">Zenodo</a>
@@ -200,39 +262,84 @@ li{margin-bottom:6px}
 </header>
 
 <nav class="tabs" aria-label="Navigation principale">
+
  <button class="tab active" onclick="showTab('publications',this)">
   Publications &amp; Préprints (<span id="count">0</span>)
  </button>
+
  <button class="tab" onclick="showTab('about',this)">
   Démarche &amp; Science 4.0
  </button>
+
  <button class="tab" onclick="showTab('lzac',this)">
   Projet lunaire — L-ZAC
  </button>
+
  <button class="tab" onclick="showTab('conferences',this)">
   Conférences &amp; Collaborations
  </button>
+
 </nav>
 
 <main>
 
 <section id="panel-publications" class="panel active">
+
+ <div class="card feature">
+  <small>NOUVELLE PUBLICATION · 24 NOVEMBRE 2026</small>
+
+  <h2 style="margin-top:10px">
+   Oncologie théorique — Science 4.0
+  </h2>
+
+  <p>
+   Cette contribution distingue la pression interstitielle, son gradient spatial,
+   les écoulements du liquide et le passage des cellules tumorales dans les
+   vaisseaux. Elle propose un cadre mathématique et des hypothèses testables,
+   sans validation expérimentale ni clinique.
+  </p>
+
+  <p class="meta">
+   Online Journal of Clinical and Medical Case Reports ·
+   Vol. 3, n° 1, pp. 1–8 ·
+   DOI affiché : 10.64258/3067-7130.2026.1020065
+   (activation à confirmer)
+  </p>
+
+  <div class="actions">
+   <a class="btn"
+      href="https://laurinpublishers.com/Journals/OCLMCR/Interstitial-Fluid-Pressure-and-Tumor-Cell-Dissemination-Hydrodynamic-Constraints-and-Testable-Cybernetic-Hypotheses-in-Clinical-Oncology-065.pdf"
+      target="_blank"
+      rel="noopener noreferrer">
+    Lire le PDF publié
+   </a>
+
+   <a class="btn" href="#pub-interstitial_pressure_oncology_2026">
+    Référence bibliographique
+   </a>
+  </div>
+ </div>
+
  <div class="card feature">
   <small>NOUVELLES PUBLICATIONS · 12 NOVEMBRE 2026</small>
+
   <h2 style="margin-top:10px">
    Neurosciences et systèmes dynamiques — Science 4.0
   </h2>
+
   <p>
    Deux nouvelles contributions théoriques explorent les mécanismes
    de stabilité et de transitions en neurophysiologie. Les modèles
    nécessitent une validation expérimentale indépendante.
   </p>
+
   <ul>
    <li>
     <a href="#pub-hopf_interoception_jpir_2026">
      Instabilité de Hopf, interoception et attaques de panique
     </a>
    </li>
+
    <li>
     <a href="#pub-rem_motor_gating_ajpr_2026">
      Sommeil paradoxal : inhibition motrice et fluctuations stochastiques
@@ -248,57 +355,76 @@ li{margin-bottom:6px}
   aria-label="Filtrer les publications"
   oninput="filterPublications()"
  >
+
  <div id="publications"></div>
+
 </section>
 
 <section id="panel-about" class="panel">
+
  <div class="card">
   <h2>Orientation de recherche</h2>
+
   <p>
    Mes travaux s'articulent autour de l'application de la thermodynamique
    des systèmes ouverts, de la théorie de l'information et de la
    cybernétique à la résilience des architectures complexes,
    tant biologiques que physiques.
   </p>
+
   <p>
    L'objectif central est de modéliser les transitions de régime
    dynamique sous contrainte d'épuisement ou de saturation,
    en privilégiant l'étude des flux et des boucles de rétroaction.
   </p>
  </div>
+
  <div class="card">
   <h2>Le framework Science 4.0</h2>
+
   <p>
    Science 4.0 est une grille de lecture interdisciplinaire qui explore
    les analogies entre phénomènes physiques hors équilibre
    et régulation des réseaux biologiques.
   </p>
+
   <ul>
    <li><strong>Dynamique des flux :</strong> traitement du signal et cinétique temporelle des biomarqueurs physiologiques.</li>
    <li><strong>Formalisation mathématique :</strong> modèles de stabilité, rétroaction et transitions dynamiques.</li>
    <li><strong>Science ouverte :</strong> diffusion d'hypothèses sous forme de préprints et publications.</li>
   </ul>
  </div>
+
 </section>
 
 <section id="panel-lzac" class="panel">
+
  <div class="card lunar">
+
   <div style="color:#7dd3fc;font-size:.78rem;font-weight:700">
    SCIENCE 4.0 · RECHERCHE SPATIALE EXPLORATOIRE
   </div>
+
   <h2 style="margin:12px 0">
    L-ZAC — Étude de concept pour l'environnement lunaire
   </h2>
+
   <p>
    Explorer la maîtrise des différences de potentiel et des risques
    de décharges électrostatiques lors d'interactions entre équipements
    dans un environnement lunaire contraignant.
   </p>
-  <div class="tag">Étude théorique et numérique · Non qualifiée</div>
+
+  <div class="tag">
+   Étude théorique et numérique · Non qualifiée
+  </div>
+
  </div>
 
  <div class="card">
+
   <h2>Objectif du projet</h2>
+
   <p>
    L-ZAC est une piste de recherche indépendante portant sur
    des architectures de contact et de maîtrise des charges électriques.
@@ -306,43 +432,54 @@ li{margin-bottom:6px}
    modéliser les interactions entre électricité, matériaux et environnement,
    puis définir les vérifications nécessaires.
   </p>
+
   <p>
    Aucun prototype qualifié ni démonstration opérationnelle
    n'est revendiqué à ce stade.
   </p>
+
  </div>
 
  <div class="grid">
+
   <div class="card">
    <h3>AXE 01 — Électrostatique</h3>
    <p>Différentiels de potentiel et régimes transitoires susceptibles de favoriser une décharge.</p>
   </div>
+
   <div class="card">
    <h3>AXE 02 — Matériaux</h3>
    <p>Vide, variations thermiques et interfaces entre matériaux.</p>
   </div>
+
   <div class="card">
    <h3>AXE 03 — Modélisation</h3>
    <p>Modèles électriques, thermiques et mécaniques de fonctionnement et de défaut.</p>
   </div>
+
   <div class="card">
    <h3>AXE 04 — Sûreté</h3>
    <p>Critères de réfutation, incertitudes et essais nécessaires.</p>
   </div>
+
  </div>
 
  <div class="card">
+
   <h2>Méthode Science 4.0</h2>
+
   <p>
    Le projet distingue les calculs établis dans un modèle,
    les hypothèses de conception et les résultats à vérifier
    expérimentalement.
   </p>
+
   <ul>
    <li>[C] Calcul : reproductible sous les hypothèses annoncées.</li>
    <li>[H] Hypothèse : choix de conception non encore validé.</li>
    <li>[E] Expérience : mesure ou essai restant nécessaire.</li>
   </ul>
+
  </div>
 
  <div class="notice">
@@ -353,11 +490,15 @@ li{margin-bottom:6px}
    de la NASA, de l'ESA ou d'une autre agence spatiale.
   </p>
  </div>
+
 </section>
 
 <section id="panel-conferences" class="panel">
+
  <div class="card">
+
   <h2>Contributions et conférences scientifiques internationales (2027)</h2>
+
   <p>
    Invitations et communications envisagées ;
    la participation effective et le statut de chaque intervention
@@ -365,35 +506,81 @@ li{margin-bottom:6px}
   </p>
 
   <div class="pub">
+
    <h3>International Congress on Aging &amp; Gerontology (ICAG 2027)</h3>
-   <div class="meta">Tokyo · 14–15 avril 2027 · Oral Presentation</div>
-   <p>Epigenetic Integrity &amp; Biological Steering: Inverting Cellular Aging Dynamics through the Bio-OS Architecture and Nano-Vectorized Carrier Systems</p>
+
+   <div class="meta">
+    Tokyo · 14–15 avril 2027 · Oral Presentation
+   </div>
+
+   <p>
+    Epigenetic Integrity &amp; Biological Steering: Inverting Cellular Aging
+    Dynamics through the Bio-OS Architecture and Nano-Vectorized Carrier Systems
+   </p>
+
   </div>
 
   <div class="pub">
+
    <h3>3rd International Conference on Gravitation, Astrophysics and Cosmology (ICGAC 2027)</h3>
-   <div class="meta">Berlin · 26–27 mai 2027 · Keynote Speaker</div>
-   <p>Science 4.0 and Cosmic Infodynamics: Modeling Invisible Gravitational Structures and Systemic Convergence in the Outer Solar System</p>
+
+   <div class="meta">
+    Berlin · 26–27 mai 2027 · Keynote Speaker
+   </div>
+
+   <p>
+    Science 4.0 and Cosmic Infodynamics: Modeling Invisible Gravitational
+    Structures and Systemic Convergence in the Outer Solar System
+   </p>
+
   </div>
 
   <div class="pub">
+
    <h3>2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology (ICAGAC 2027)</h3>
-   <div class="meta">Amsterdam · 20–21 septembre 2027 · Plenary Speaker</div>
-   <p>Non-Equilibrium Dynamics and Extended Field Interactions in Celestial Mechanics</p>
+
+   <div class="meta">
+    Amsterdam · 20–21 septembre 2027 · Plenary Speaker
+   </div>
+
+   <p>
+    Non-Equilibrium Dynamics and Extended Field Interactions in Celestial Mechanics
+   </p>
+
   </div>
 
   <div class="pub">
+
    <h3>5th International Summit on Gravitation, Astrophysics and Cosmology (ISGAC 2027)</h3>
-   <div class="meta">Milan · 26–27 avril 2027 · Keynote Speaker</div>
-   <p>Project F5 and the $\kappa$-Law Formalism: Systemic Dynamics and Metric Coupling in Non-Equilibrium Gravitation</p>
+
+   <div class="meta">
+    Milan · 26–27 avril 2027 · Keynote Speaker
+   </div>
+
+   <p>
+    Project F5 and the $\kappa$-Law Formalism: Systemic Dynamics and
+    Metric Coupling in Non-Equilibrium Gravitation
+   </p>
+
   </div>
 
   <div class="pub">
+
    <h3>Global Summit on Advances in Astrophysics, Gravitation and Cosmology (ASTROPHYSICS2027)</h3>
-   <div class="meta">Florence · 19–20 mai 2027 · Invited Speaker</div>
-   <p>Topological Matrices and Thermodynamic Limits of Information: Overcoming Reductionism in Population-Level Astrophysics</p>
+
+   <div class="meta">
+    Florence · 19–20 mai 2027 · Invited Speaker
+   </div>
+
+   <p>
+    Topological Matrices and Thermodynamic Limits of Information:
+    Overcoming Reductionism in Population-Level Astrophysics
+   </p>
+
   </div>
+
  </div>
+
 </section>
 
 </main>
@@ -408,7 +595,7 @@ li{margin-bottom:6px}
 "use strict";
 
 /*
- Catalogue des 37 références.
+ Catalogue des 38 références.
  Format :
  catégorie | clé | statut | titre | URL | métadonnées | bouton
 */
@@ -442,6 +629,7 @@ const CATALOGUE=String.raw`
 4|bio_os_standardization_2026|Publié|Industrial Standardization of the Bio-OS: Algorithmic Codification of Resilience Engineering Guidelines and Version V8 Architecture|https://medwinpublishers.com/article-description.php?artId=14225|2026 · MedWin Publishers|Consulter
 4|cellular_resilience_2026|Publié|Science 4.0-Architecture of Cellular Resilience and Living Signal Optimization|https://doi.org/10.23880/izab-16000673|2026 · International Journal of Zoology and Animal Biology · DOI: 10.23880/izab-16000673|Lien DOI
 4|bio_os_governance_2026|Publié|Science 4.0: Comprehensive Architecture of the Biological Operating System (Bio-OS) A Framework for Systemic Resilience and Industrialized Bio-Governance|https://doi.org/10.23880/izab-16000679|2026 · International Journal of Zoology and Animal Biology · DOI: 10.23880/izab-16000679|Lien DOI
+5|interstitial_pressure_oncology_2026|Publié|Interstitial Fluid Pressure and Tumor Cell Dissemination: Hydrodynamic Constraints and Testable Cybernetic Hypotheses in Clinical Oncology|https://laurinpublishers.com/Journals/OCLMCR/Interstitial-Fluid-Pressure-and-Tumor-Cell-Dissemination-Hydrodynamic-Constraints-and-Testable-Cybernetic-Hypotheses-in-Clinical-Oncology-065.pdf|2026 · Online Journal of Clinical and Medical Case Reports · Vol. 3, n° 1, pp. 1–8 · Publié le 24/11/2026 · DOI affiché : 10.64258/3067-7130.2026.1020065 (activation à confirmer)|PDF de l’article publié
 5|bbb_shielding_tia_2026|Publié|Bio-Electrodynamic Shielding of the Blood-Brain Barrier: Non-Equilibrium Hydrodynamics to Prevent Post-Ischemic Micro-Thrombosis and Transient Ischemic Attacks (TIA)|https://doi.org/10.3065-7059/jcdpc.2026.032|2026 · Journal of Chronic Disease Prevention and Care · Vol. 3, Iss. 4, pp. 1–4 · ISSN: 3065-7059|Consulter
 5|ischemic_endothelial_snr_2026|Publié|Non-Equilibrium Bioenergetic Information Routing and Signal-to-Noise Ratio Optimization in Ischemic Endothelial Repair: A Clinical Framework for Microvascular Recovery|https://www.scieniqpublishers.com/advance-medical-and-clinical-research-current-issue/|2026 · Advance Medical and Clinical Research · Vol. 7, Iss. 4, pp. 436–438|Consulter
 5|mams_no_reflow_2026|Publié|Targeting Mitochondrial-Endoplasmic Reticulum Contact Sites (MAMs) Bioenergetics to Prevent Myocardial No-Reflow: A Non-Equilibrium Thermodynamic Framework|https://ajmcrr.com/index.php/pub/article/view/456|2026 · American Journal of Medical and Clinical Research & Reviews · ISSN: 2835-6276|Consulter
@@ -474,31 +662,51 @@ function node(t,cls,txt){
 }
 
 function render(){
+
  const root=document.getElementById("publications");
  root.replaceChildren();
 
  GROUPES.forEach((name,i)=>{
+
   const section=node("section","group-section");
   section.append(node("h2","group",name));
 
   PUBS.filter(p=>p.g===i+1).forEach(p=>{
-   const recent=["hopf_interoception_jpir_2026","rem_motor_gating_ajpr_2026"].includes(p.id);
+
+   const recent=[
+    "interstitial_pressure_oncology_2026",
+    "hopf_interoception_jpir_2026",
+    "rem_motor_gating_ajpr_2026"
+   ].includes(p.id);
+
    const card=node("article","pub"+(recent?" recent":""));
+
    card.id="pub-"+p.id;
-   card.dataset.search=(p.title+" "+p.meta+" "+p.status+" "+p.url).toLowerCase();
+
+   card.dataset.search=(
+    p.title+" "+p.meta+" "+p.status+" "+p.url
+   ).toLowerCase();
 
    const title=node("div","pub-title");
+
    if(p.url){
+
     const a=node("a","",p.title);
+
     a.href=p.url;
     a.target="_blank";
     a.rel="noopener noreferrer";
+
     title.append(a);
+
    }else{
+
     title.textContent=p.title;
+
    }
 
    const meta=node("div","meta");
+
    const statusClass=p.status==="Sous revue"
     ?"review"
     :p.status==="Publié"?"":"preprint";
@@ -511,38 +719,51 @@ function render(){
    const actions=node("div","actions");
 
    if(p.url){
+
     const a=node("a","btn",p.label||"Consulter");
+
     a.href=p.url;
     a.target="_blank";
     a.rel="noopener noreferrer";
+
     actions.append(a);
+
    }
 
    const b=node("button","btn","BibTeX");
+
    b.type="button";
    b.onclick=()=>copyBib(p,b);
+
    actions.append(b);
 
    card.append(title,meta,actions);
+
    section.append(card);
+
   });
 
   root.append(section);
+
  });
 
  document.getElementById("count").textContent=PUBS.length;
+
 }
 
 function filterPublications(){
+
  const val=document.getElementById("search")
   .value.normalize("NFD")
   .replace(/[\u0300-\u036f]/g,"")
   .toLowerCase();
 
  document.querySelectorAll(".group-section").forEach(group=>{
+
   let any=false;
 
   group.querySelectorAll(".pub").forEach(card=>{
+
    const ok=(card.dataset.search+" "+card.textContent)
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g,"")
@@ -550,37 +771,53 @@ function filterPublications(){
     .includes(val);
 
    card.classList.toggle("hidden",!ok);
+
    if(ok)any=true;
+
   });
 
   group.classList.toggle("hidden",!any);
+
  });
+
 }
 
 function showTab(tab,btn){
+
  if(!["publications","about","lzac","conferences"].includes(tab))return;
 
  document.querySelectorAll(".panel").forEach(p=>{
+
   p.classList.toggle("active",p.id==="panel-"+tab);
+
  });
 
  document.querySelectorAll(".tab").forEach(b=>{
+
   b.classList.remove("active");
+
  });
 
  if(btn){
+
   btn.classList.add("active");
+
  }else{
+
   const found=[...document.querySelectorAll(".tab")].find(b=>
    b.getAttribute("onclick").includes("'"+tab+"'")
   );
+
   if(found)found.classList.add("active");
+
  }
 
  history.replaceState(null,"","#"+tab);
+
 }
 
 function copyBib(p,b){
+
  const author=p.meta.includes("Chartres")
   ?"Boblique, Julien and Chartres, Jean-Marc"
   :p.meta.includes("Berón")
@@ -588,7 +825,11 @@ function copyBib(p,b){
    :"Boblique, Julien";
 
  const journal=p.meta.split("·")[1]?.trim()||"";
- const doi=p.meta.match(/DOI(?: annoncé| affiché)?:\s*(10\.[^ ]+)/)?.[1]?.replace(/[,;]$/,"");
+
+ const doi=p.meta
+  .match(/DOI(?: annoncé| affiché)?:\s*(10\.[^ ]+)/)?.[1]
+  ?.replace(/[,;]$/,"");
+
  const esc=s=>s.replace(/\\/g,"\\textbackslash ").replace(/[{}]/g,"");
 
  const fields=[
@@ -596,48 +837,69 @@ function copyBib(p,b){
   "  author={"+author+"}",
   journal?"  journal={"+journal+"}":"",
   "  year={2026}",
+  p.id==="interstitial_pressure_oncology_2026"?"  volume={3}":"",
+  p.id==="interstitial_pressure_oncology_2026"?"  number={1}":"",
+  p.id==="interstitial_pressure_oncology_2026"?"  pages={1--8}":"",
   doi?"  doi={"+doi+"}":"",
   p.url?"  url={"+p.url+"}":""
  ].filter(Boolean);
 
  const kind=p.status.includes("Zenodo")?"misc":"article";
+
  const bib="@"+kind+"{"+p.id+",\n"+fields.join(",\n")+"\n}";
 
  const fallback=()=>window.prompt("Copiez la référence BibTeX :",bib);
 
  if(!navigator.clipboard){
+
   fallback();
   return;
+
  }
 
  navigator.clipboard.writeText(bib)
   .then(()=>{
+
    const before=b.textContent;
+
    b.textContent="Copié !";
+
    setTimeout(()=>b.textContent=before,1600);
+
   })
   .catch(fallback);
+
 }
 
 document.addEventListener("DOMContentLoaded",()=>{
+
  render();
 
  const tab=decodeURIComponent(location.hash.slice(1));
 
  if(["publications","about","lzac","conferences"].includes(tab)){
+
   showTab(tab);
+
  }
 
  if(window.renderMathInElement){
+
   renderMathInElement(document.body,{
+
    delimiters:[
     {left:"$$",right:"$$",display:true},
     {left:"$",right:"$",display:false}
    ],
+
    throwOnError:false
+
   });
+
  }
+
 });
+
 </script>
 </body>
 </html>
